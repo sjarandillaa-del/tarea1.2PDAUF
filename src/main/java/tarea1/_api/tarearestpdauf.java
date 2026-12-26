@@ -7,6 +7,6 @@ public class tarearestpdauf {
 
 		@GetMapping("/")
 		public String hola() {
-			return "Hola";
+			return "Hola, bienvenido a la API de PDAUF";
 		}
 }
