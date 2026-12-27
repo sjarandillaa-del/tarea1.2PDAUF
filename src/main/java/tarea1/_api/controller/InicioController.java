@@ -18,7 +18,7 @@ import tarea1._api.repository.ProductoRepository;
 
 @RestController
 @RequestMapping("/api/productos")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = "${FRONTEND_URL:http://localhost:5173}")
 public class InicioController {
 
     @Autowired
